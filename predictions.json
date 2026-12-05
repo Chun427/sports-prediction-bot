@@ -1,54 +1,54 @@
 {
-  "efc7c7c4a8de1f77ebb8ecd5d7282038": {
+  "660e53501179ad96e6e960f9b259529e": {
     "prediction": {
-      "game_id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
+      "game_id": "660e53501179ad96e6e960f9b259529e",
       "sport": "NBA",
-      "home": "Dallas Mavericks",
-      "away": "San Antonio Spurs",
-      "start_time": "2026-12-05T10:40:00+08:00",
+      "home": "Detroit Pistons",
+      "away": "Boston Celtics",
+      "start_time": "2026-12-06T08:40:00+08:00",
       "market": {
-        "asian_handicap": 8.5,
-        "over_under": 223.5,
+        "asian_handicap": 5.5,
+        "over_under": 207.0,
         "odds_source": "the-odds-api/consensus",
-        "timestamp": "2026-12-04T15:59:31.108003+00:00"
+        "timestamp": "2026-12-05T13:22:35.058541+00:00"
       },
       "bookmaker_count": 9,
       "fair_prob": {
-        "away": 0.7372,
-        "home": 0.2628
+        "away": 0.6502,
+        "home": 0.3498
       },
       "best_odds": {
-        "home": 3.75,
-        "away": 1.32
+        "home": 2.82,
+        "away": 1.5
       },
       "edge": {
-        "away": -0.0269,
-        "home": -0.0146
+        "away": -0.0248,
+        "home": -0.0135
       },
       "best_pick": null,
-      "avg_overround": 0.0417,
+      "avg_overround": 0.0394,
       "model": "market_implied_v1",
-      "generated_at": "2026-12-04T23:59:30+08:00",
+      "generated_at": "2026-12-05T21:22:34+08:00",
       "model_score": {
         "type": "normal_margin",
         "sport": "NBA",
-        "expected_margin": -8.5,
-        "expected_total": 223.5,
+        "expected_margin": -5.5,
+        "expected_total": 207.0,
         "sigma": 12.0,
         "outcome_probs": {
-          "home": 0.2394,
-          "away": 0.7606
+          "home": 0.3234,
+          "away": 0.6766
         }
       },
       "model_mc": {
         "n": 20000,
         "win_prob": {
-          "home": 0.2407,
-          "away": 0.7593
+          "home": 0.3196,
+          "away": 0.6804
         }
       },
       "phase": "early_12h"
     },
-    "pre_pushed_at": "2026-12-04T23:59:31+08:00"
+    "pre_pushed_at": "2026-12-05T21:22:35+08:00"
   }
 }
