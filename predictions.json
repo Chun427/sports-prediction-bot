@@ -1,1 +1,106 @@
-{}
+{
+  "d227a4aed470de9d15141e0e5fd3191e": {
+    "prediction": {
+      "game_id": "d227a4aed470de9d15141e0e5fd3191e",
+      "sport": "NBA",
+      "home": "Atlanta Hawks",
+      "away": "Boston Celtics",
+      "start_time": "2026-12-09T08:10:00+08:00",
+      "market": {
+        "asian_handicap": 5.0,
+        "over_under": 217.5,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2026-12-08T19:54:17.791202+00:00"
+      },
+      "bookmaker_count": 9,
+      "fair_prob": {
+        "away": 0.6346,
+        "home": 0.3654
+      },
+      "best_odds": {
+        "home": 2.67,
+        "away": 1.53
+      },
+      "edge": {
+        "away": -0.0291,
+        "home": -0.0243
+      },
+      "best_pick": null,
+      "avg_overround": 0.0406,
+      "model": "market_implied_v1",
+      "generated_at": "2026-12-09T03:54:17+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": -5.0,
+        "expected_total": 217.5,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.3385,
+          "away": 0.6615
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.3453,
+          "away": 0.6547
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2026-12-09T03:54:17+08:00"
+  },
+  "c3b57d1696c9a70238a581ec77f73205": {
+    "prediction": {
+      "game_id": "c3b57d1696c9a70238a581ec77f73205",
+      "sport": "NBA",
+      "home": "Memphis Grizzlies",
+      "away": "San Antonio Spurs",
+      "start_time": "2026-12-09T10:40:00+08:00",
+      "market": {
+        "asian_handicap": 9.5,
+        "over_under": 217.0,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2026-12-08T19:54:18.473883+00:00"
+      },
+      "bookmaker_count": 9,
+      "fair_prob": {
+        "away": 0.7657,
+        "home": 0.2343
+      },
+      "best_odds": {
+        "home": 4.21,
+        "away": 1.26
+      },
+      "edge": {
+        "away": -0.0352,
+        "home": -0.0135
+      },
+      "best_pick": null,
+      "avg_overround": 0.043,
+      "model": "market_implied_v1",
+      "generated_at": "2026-12-09T03:54:17+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": -9.5,
+        "expected_total": 217.0,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.2143,
+          "away": 0.7857
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.214,
+          "away": 0.7861
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2026-12-09T03:54:18+08:00"
+  }
+}
