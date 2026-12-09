@@ -1,4 +1,637 @@
 {
-  "games": [],
-  "updated_at": "2026-12-09T12:27:06+08:00"
+  "games": [
+    {
+      "id": "9cfc9baa9752f981c0113b26b79b944b",
+      "sport": "NBA",
+      "sport_key": "basketball_nba",
+      "home": "Charlotte Hornets",
+      "away": "New York Knicks",
+      "start_time": "2026-12-11T08:10:00+08:00",
+      "commence_time_utc": "2026-12-11T00:10:00Z",
+      "odds_h2h": [
+        {
+          "book": "fanduel",
+          "home": 2.8,
+          "away": 1.47,
+          "draw": null
+        },
+        {
+          "book": "betrivers",
+          "home": 2.75,
+          "away": 1.45,
+          "draw": null
+        },
+        {
+          "book": "draftkings",
+          "home": 2.8,
+          "away": 1.46,
+          "draw": null
+        },
+        {
+          "book": "bovada",
+          "home": 2.75,
+          "away": 1.48,
+          "draw": null
+        },
+        {
+          "book": "betmgm",
+          "home": 2.8,
+          "away": 1.45,
+          "draw": null
+        }
+      ],
+      "odds_totals": [
+        {
+          "book": "fanduel",
+          "line": 206.5,
+          "over": 1.88,
+          "under": 1.94
+        },
+        {
+          "book": "betrivers",
+          "line": 206.5,
+          "over": 1.91,
+          "under": 1.88
+        },
+        {
+          "book": "draftkings",
+          "line": 207.5,
+          "over": 1.92,
+          "under": 1.9
+        },
+        {
+          "book": "bovada",
+          "line": 207.5,
+          "over": 1.91,
+          "under": 1.91
+        },
+        {
+          "book": "betmgm",
+          "line": 207.5,
+          "over": 1.93,
+          "under": 1.91
+        },
+        {
+          "book": "lowvig",
+          "line": 207.0,
+          "over": 1.88,
+          "under": 1.98
+        },
+        {
+          "book": "betonlineag",
+          "line": 207.0,
+          "over": 1.87,
+          "under": 1.95
+        }
+      ],
+      "odds_spreads": [
+        {
+          "book": "fanduel",
+          "home_point": 5.5,
+          "away_point": -5.5
+        },
+        {
+          "book": "betrivers",
+          "home_point": 5.5,
+          "away_point": -5.5
+        },
+        {
+          "book": "draftkings",
+          "home_point": 5.5,
+          "away_point": -5.5
+        },
+        {
+          "book": "bovada",
+          "home_point": 5.5,
+          "away_point": -5.5
+        },
+        {
+          "book": "lowvig",
+          "home_point": 5.0,
+          "away_point": -5.0
+        },
+        {
+          "book": "betonlineag",
+          "home_point": 5.0,
+          "away_point": -5.0
+        }
+      ]
+    },
+    {
+      "id": "08522dc3db2b639b91f104d6bfb17fc4",
+      "sport": "NBA",
+      "sport_key": "basketball_nba",
+      "home": "Orlando Magic",
+      "away": "Chicago Bulls",
+      "start_time": "2026-12-11T08:10:00+08:00",
+      "commence_time_utc": "2026-12-11T00:10:00Z",
+      "odds_h2h": [
+        {
+          "book": "fanduel",
+          "home": 1.28,
+          "away": 3.85,
+          "draw": null
+        }
+      ],
+      "odds_totals": [
+        {
+          "book": "fanduel",
+          "line": 221.5,
+          "over": 1.89,
+          "under": 1.93
+        }
+      ],
+      "odds_spreads": [
+        {
+          "book": "fanduel",
+          "home_point": -8.5,
+          "away_point": 8.5
+        }
+      ]
+    },
+    {
+      "id": "97c753cd144d320869fe16855811442c",
+      "sport": "NBA",
+      "sport_key": "basketball_nba",
+      "home": "Washington Wizards",
+      "away": "Indiana Pacers",
+      "start_time": "2026-12-11T08:10:00+08:00",
+      "commence_time_utc": "2026-12-11T00:10:00Z",
+      "odds_h2h": [
+        {
+          "book": "fanduel",
+          "home": 2.54,
+          "away": 1.54,
+          "draw": null
+        },
+        {
+          "book": "betrivers",
+          "home": 2.55,
+          "away": 1.51,
+          "draw": null
+        },
+        {
+          "book": "draftkings",
+          "home": 2.56,
+          "away": 1.53,
+          "draw": null
+        },
+        {
+          "book": "bovada",
+          "home": 2.65,
+          "away": 1.51,
+          "draw": null
+        },
+        {
+          "book": "betmgm",
+          "home": 2.5,
+          "away": 1.54,
+          "draw": null
+        }
+      ],
+      "odds_totals": [
+        {
+          "book": "fanduel",
+          "line": 232.5,
+          "over": 1.93,
+          "under": 1.89
+        },
+        {
+          "book": "betrivers",
+          "line": 231.5,
+          "over": 1.82,
+          "under": 2.0
+        },
+        {
+          "book": "draftkings",
+          "line": 232.5,
+          "over": 1.91,
+          "under": 1.91
+        },
+        {
+          "book": "bovada",
+          "line": 232.5,
+          "over": 1.91,
+          "under": 1.91
+        },
+        {
+          "book": "betmgm",
+          "line": 232.5,
+          "over": 1.93,
+          "under": 1.91
+        },
+        {
+          "book": "lowvig",
+          "line": 232.5,
+          "over": 1.93,
+          "under": 1.93
+        },
+        {
+          "book": "betonlineag",
+          "line": 232.5,
+          "over": 1.91,
+          "under": 1.91
+        }
+      ],
+      "odds_spreads": [
+        {
+          "book": "fanduel",
+          "home_point": 4.5,
+          "away_point": -4.5
+        },
+        {
+          "book": "betrivers",
+          "home_point": 4.5,
+          "away_point": -4.5
+        },
+        {
+          "book": "draftkings",
+          "home_point": 4.5,
+          "away_point": -4.5
+        },
+        {
+          "book": "bovada",
+          "home_point": 4.5,
+          "away_point": -4.5
+        },
+        {
+          "book": "betmgm",
+          "home_point": 4.5,
+          "away_point": -4.5
+        },
+        {
+          "book": "lowvig",
+          "home_point": 4.5,
+          "away_point": -4.5
+        },
+        {
+          "book": "betonlineag",
+          "home_point": 4.5,
+          "away_point": -4.5
+        }
+      ]
+    },
+    {
+      "id": "b7805ab7469f9b223ebcc6617187b894",
+      "sport": "NBA",
+      "sport_key": "basketball_nba",
+      "home": "Brooklyn Nets",
+      "away": "New Orleans Pelicans",
+      "start_time": "2026-12-11T08:40:00+08:00",
+      "commence_time_utc": "2026-12-11T00:40:00Z",
+      "odds_h2h": [
+        {
+          "book": "fanduel",
+          "home": 1.86,
+          "away": 1.98,
+          "draw": null
+        },
+        {
+          "book": "betrivers",
+          "home": 1.88,
+          "away": 1.91,
+          "draw": null
+        },
+        {
+          "book": "draftkings",
+          "home": 1.86,
+          "away": 1.98,
+          "draw": null
+        },
+        {
+          "book": "bovada",
+          "home": 1.83,
+          "away": 2.0,
+          "draw": null
+        },
+        {
+          "book": "betmgm",
+          "home": 1.89,
+          "away": 1.95,
+          "draw": null
+        }
+      ],
+      "odds_totals": [
+        {
+          "book": "fanduel",
+          "line": 230.5,
+          "over": 1.88,
+          "under": 1.94
+        },
+        {
+          "book": "betrivers",
+          "line": 230.5,
+          "over": 1.92,
+          "under": 1.88
+        },
+        {
+          "book": "draftkings",
+          "line": 231.5,
+          "over": 1.94,
+          "under": 1.88
+        },
+        {
+          "book": "bovada",
+          "line": 231.5,
+          "over": 1.95,
+          "under": 1.87
+        },
+        {
+          "book": "betmgm",
+          "line": 231.5,
+          "over": 1.95,
+          "under": 1.89
+        },
+        {
+          "book": "lowvig",
+          "line": 231.0,
+          "over": 1.88,
+          "under": 1.98
+        },
+        {
+          "book": "betonlineag",
+          "line": 231.0,
+          "over": 1.87,
+          "under": 1.95
+        }
+      ],
+      "odds_spreads": [
+        {
+          "book": "fanduel",
+          "home_point": -1.5,
+          "away_point": 1.5
+        },
+        {
+          "book": "betrivers",
+          "home_point": -1.5,
+          "away_point": 1.5
+        },
+        {
+          "book": "draftkings",
+          "home_point": -1.5,
+          "away_point": 1.5
+        },
+        {
+          "book": "bovada",
+          "home_point": -1.5,
+          "away_point": 1.5
+        },
+        {
+          "book": "betmgm",
+          "home_point": -1.5,
+          "away_point": 1.5
+        },
+        {
+          "book": "lowvig",
+          "home_point": 0.0,
+          "away_point": 0.0
+        },
+        {
+          "book": "betonlineag",
+          "home_point": 0.0,
+          "away_point": 0.0
+        }
+      ]
+    },
+    {
+      "id": "88c22bc043ecfdd25c812ef826078964",
+      "sport": "NBA",
+      "sport_key": "basketball_nba",
+      "home": "Phoenix Suns",
+      "away": "Oklahoma City Thunder",
+      "start_time": "2026-12-11T10:10:00+08:00",
+      "commence_time_utc": "2026-12-11T02:10:00Z",
+      "odds_h2h": [
+        {
+          "book": "fanduel",
+          "home": 2.3,
+          "away": 1.65,
+          "draw": null
+        },
+        {
+          "book": "betrivers",
+          "home": 2.28,
+          "away": 1.64,
+          "draw": null
+        },
+        {
+          "book": "draftkings",
+          "home": 2.18,
+          "away": 1.71,
+          "draw": null
+        },
+        {
+          "book": "bovada",
+          "home": 2.2,
+          "away": 1.71,
+          "draw": null
+        },
+        {
+          "book": "betmgm",
+          "home": 2.2,
+          "away": 1.69,
+          "draw": null
+        }
+      ],
+      "odds_totals": [
+        {
+          "book": "fanduel",
+          "line": 221.5,
+          "over": 1.95,
+          "under": 1.87
+        },
+        {
+          "book": "betrivers",
+          "line": 222.5,
+          "over": 2.08,
+          "under": 1.76
+        },
+        {
+          "book": "draftkings",
+          "line": 221.5,
+          "over": 1.88,
+          "under": 1.94
+        },
+        {
+          "book": "bovada",
+          "line": 221.5,
+          "over": 1.87,
+          "under": 1.95
+        },
+        {
+          "book": "betmgm",
+          "line": 221.5,
+          "over": 1.91,
+          "under": 1.93
+        },
+        {
+          "book": "lowvig",
+          "line": 221.5,
+          "over": 1.88,
+          "under": 1.99
+        },
+        {
+          "book": "betonlineag",
+          "line": 221.5,
+          "over": 1.86,
+          "under": 1.96
+        }
+      ],
+      "odds_spreads": [
+        {
+          "book": "fanduel",
+          "home_point": 2.5,
+          "away_point": -2.5
+        },
+        {
+          "book": "betrivers",
+          "home_point": 2.5,
+          "away_point": -2.5
+        },
+        {
+          "book": "draftkings",
+          "home_point": 2.5,
+          "away_point": -2.5
+        },
+        {
+          "book": "bovada",
+          "home_point": 2.5,
+          "away_point": -2.5
+        },
+        {
+          "book": "betmgm",
+          "home_point": 2.5,
+          "away_point": -2.5
+        },
+        {
+          "book": "lowvig",
+          "home_point": 2.5,
+          "away_point": -2.5
+        },
+        {
+          "book": "betonlineag",
+          "home_point": 2.5,
+          "away_point": -2.5
+        }
+      ]
+    },
+    {
+      "id": "34ff61dda661c447d568b9cfa765c26d",
+      "sport": "NBA",
+      "sport_key": "basketball_nba",
+      "home": "Los Angeles Clippers",
+      "away": "Houston Rockets",
+      "start_time": "2026-12-11T11:40:00+08:00",
+      "commence_time_utc": "2026-12-11T03:40:00Z",
+      "odds_h2h": [
+        {
+          "book": "fanduel",
+          "home": 4.1,
+          "away": 1.26,
+          "draw": null
+        },
+        {
+          "book": "betrivers",
+          "home": 3.9,
+          "away": 1.26,
+          "draw": null
+        },
+        {
+          "book": "draftkings",
+          "home": 4.0,
+          "away": 1.26,
+          "draw": null
+        },
+        {
+          "book": "bovada",
+          "home": 3.95,
+          "away": 1.26,
+          "draw": null
+        },
+        {
+          "book": "betmgm",
+          "home": 4.1,
+          "away": 1.27,
+          "draw": null
+        }
+      ],
+      "odds_totals": [
+        {
+          "book": "fanduel",
+          "line": 220.5,
+          "over": 1.91,
+          "under": 1.91
+        },
+        {
+          "book": "betrivers",
+          "line": 220.5,
+          "over": 1.88,
+          "under": 1.91
+        },
+        {
+          "book": "draftkings",
+          "line": 221.5,
+          "over": 1.88,
+          "under": 1.93
+        },
+        {
+          "book": "bovada",
+          "line": 221.5,
+          "over": 1.87,
+          "under": 1.95
+        },
+        {
+          "book": "betmgm",
+          "line": 221.5,
+          "over": 1.91,
+          "under": 1.93
+        },
+        {
+          "book": "lowvig",
+          "line": 222.0,
+          "over": 1.93,
+          "under": 1.93
+        },
+        {
+          "book": "betonlineag",
+          "line": 222.0,
+          "over": 1.91,
+          "under": 1.91
+        }
+      ],
+      "odds_spreads": [
+        {
+          "book": "fanduel",
+          "home_point": 9.5,
+          "away_point": -9.5
+        },
+        {
+          "book": "betrivers",
+          "home_point": 9.5,
+          "away_point": -9.5
+        },
+        {
+          "book": "draftkings",
+          "home_point": 9.5,
+          "away_point": -9.5
+        },
+        {
+          "book": "bovada",
+          "home_point": 9.5,
+          "away_point": -9.5
+        },
+        {
+          "book": "lowvig",
+          "home_point": 9.5,
+          "away_point": -9.5
+        },
+        {
+          "book": "betonlineag",
+          "home_point": 9.5,
+          "away_point": -9.5
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-10T02:14:49+08:00"
 }
