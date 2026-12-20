@@ -111,53 +111,49 @@
       "away": "Chicago Bulls",
       "start_time": "2026-12-20T09:10:00+08:00",
       "market": {
-        "asian_handicap": -6.0,
+        "asian_handicap": -5.5,
         "over_under": 227.5,
         "odds_source": "the-odds-api/consensus",
-        "timestamp": "2026-12-19T15:09:21.103136+00:00"
+        "timestamp": "2026-12-20T00:44:34.631481+00:00"
       },
       "bookmaker_count": 9,
       "fair_prob": {
-        "away": 0.328,
-        "home": 0.672
+        "home": 0.6465,
+        "away": 0.3535
       },
       "best_odds": {
-        "home": 1.44,
-        "away": 3.1
+        "home": 1.5,
+        "away": 2.79
       },
       "edge": {
-        "away": 0.0169,
-        "home": -0.0324
+        "home": -0.0303,
+        "away": -0.0137
       },
-      "best_pick": {
-        "outcome": "away",
-        "edge": 0.0169,
-        "odds": 3.1
-      },
-      "avg_overround": 0.0417,
+      "best_pick": null,
+      "avg_overround": 0.039,
       "model": "market_implied_v1",
-      "generated_at": "2026-12-19T23:09:20+08:00",
+      "generated_at": "2026-12-20T08:44:33+08:00",
       "model_score": {
         "type": "normal_margin",
         "sport": "NBA",
-        "expected_margin": 6.0,
+        "expected_margin": 5.5,
         "expected_total": 227.5,
         "sigma": 12.0,
         "outcome_probs": {
-          "home": 0.6915,
-          "away": 0.3085
+          "home": 0.6766,
+          "away": 0.3234
         }
       },
       "model_mc": {
         "n": 20000,
         "win_prob": {
-          "home": 0.6853,
-          "away": 0.3147
+          "home": 0.6786,
+          "away": 0.3214
         }
       },
-      "phase": "early_12h"
+      "phase": "pre_match_40m"
     },
-    "pre_pushed_at": "2026-12-19T23:09:21+08:00"
+    "pre_pushed_at": "2026-12-20T08:44:34+08:00"
   },
   "8da3d43eeaf0f9bfd42607bad6dd5899": {
     "prediction": {
