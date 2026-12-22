@@ -275,49 +275,49 @@
       "away": "Memphis Grizzlies",
       "start_time": "2026-12-22T09:10:00+08:00",
       "market": {
-        "asian_handicap": 4.5,
-        "over_under": 225.5,
+        "asian_handicap": 3.5,
+        "over_under": 229.5,
         "odds_source": "the-odds-api/consensus",
-        "timestamp": "2026-12-21T18:15:54.696930+00:00"
+        "timestamp": "2026-12-22T00:43:51.426289+00:00"
       },
       "bookmaker_count": 9,
       "fair_prob": {
-        "away": 0.6214,
-        "home": 0.3786
+        "home": 0.3975,
+        "away": 0.6025
       },
       "best_odds": {
-        "home": 2.58,
-        "away": 1.57
+        "home": 2.48,
+        "away": 1.61
       },
       "edge": {
-        "away": -0.0245,
-        "home": -0.0231
+        "home": -0.0143,
+        "away": -0.0299
       },
       "best_pick": null,
-      "avg_overround": 0.0399,
+      "avg_overround": 0.0374,
       "model": "market_implied_v1",
-      "generated_at": "2026-12-22T02:15:54+08:00",
+      "generated_at": "2026-12-22T08:43:50+08:00",
       "model_score": {
         "type": "normal_margin",
         "sport": "NBA",
-        "expected_margin": -4.5,
-        "expected_total": 225.5,
+        "expected_margin": -3.5,
+        "expected_total": 229.5,
         "sigma": 12.0,
         "outcome_probs": {
-          "home": 0.3538,
-          "away": 0.6462
+          "home": 0.3853,
+          "away": 0.6147
         }
       },
       "model_mc": {
         "n": 20000,
         "win_prob": {
-          "home": 0.3508,
-          "away": 0.6492
+          "home": 0.3819,
+          "away": 0.6181
         }
       },
-      "phase": "early_12h"
+      "phase": "pre_match_40m"
     },
-    "pre_pushed_at": "2026-12-22T02:15:54+08:00"
+    "pre_pushed_at": "2026-12-22T08:43:51+08:00"
   },
   "ed4c5282f50add2243a234ceedcd6f90": {
     "prediction": {
@@ -327,53 +327,53 @@
       "away": "Milwaukee Bucks",
       "start_time": "2026-12-22T09:10:00+08:00",
       "market": {
-        "asian_handicap": -9.5,
-        "over_under": 222.5,
+        "asian_handicap": -12.5,
+        "over_under": 223.5,
         "odds_source": "the-odds-api/consensus",
-        "timestamp": "2026-12-21T18:15:55.166668+00:00"
+        "timestamp": "2026-12-22T00:43:52.007879+00:00"
       },
       "bookmaker_count": 9,
       "fair_prob": {
-        "away": 0.2472,
-        "home": 0.7528
+        "home": 0.8241,
+        "away": 0.1759
       },
       "best_odds": {
-        "home": 1.29,
-        "away": 4.2
+        "home": 1.18,
+        "away": 5.75
       },
       "edge": {
-        "away": 0.0381,
-        "home": -0.0288
+        "home": -0.0276,
+        "away": 0.0116
       },
       "best_pick": {
         "outcome": "away",
-        "edge": 0.0381,
-        "odds": 4.2
+        "edge": 0.0116,
+        "odds": 5.75
       },
-      "avg_overround": 0.0415,
+      "avg_overround": 0.0392,
       "model": "market_implied_v1",
-      "generated_at": "2026-12-22T02:15:54+08:00",
+      "generated_at": "2026-12-22T08:43:51+08:00",
       "model_score": {
         "type": "normal_margin",
         "sport": "NBA",
-        "expected_margin": 9.5,
-        "expected_total": 222.5,
+        "expected_margin": 12.5,
+        "expected_total": 223.5,
         "sigma": 12.0,
         "outcome_probs": {
-          "home": 0.7857,
-          "away": 0.2143
+          "home": 0.8512,
+          "away": 0.1488
         }
       },
       "model_mc": {
         "n": 20000,
         "win_prob": {
-          "home": 0.7835,
-          "away": 0.2165
+          "home": 0.8485,
+          "away": 0.1515
         }
       },
-      "phase": "early_12h"
+      "phase": "pre_match_40m"
     },
-    "pre_pushed_at": "2026-12-22T02:15:55+08:00"
+    "pre_pushed_at": "2026-12-22T08:43:52+08:00"
   },
   "f5a5219eab1cc44727004fe2bbc4ea22": {
     "prediction": {
@@ -384,32 +384,32 @@
       "start_time": "2026-12-22T09:10:00+08:00",
       "market": {
         "asian_handicap": -8.5,
-        "over_under": 221.5,
+        "over_under": 220.0,
         "odds_source": "the-odds-api/consensus",
-        "timestamp": "2026-12-21T18:15:55.642038+00:00"
+        "timestamp": "2026-12-22T00:43:52.589059+00:00"
       },
       "bookmaker_count": 9,
       "fair_prob": {
-        "away": 0.2633,
-        "home": 0.7367
+        "home": 0.7324,
+        "away": 0.2676
       },
       "best_odds": {
-        "home": 1.31,
-        "away": 3.75
+        "home": 1.33,
+        "away": 3.7
       },
       "edge": {
-        "away": -0.0126,
-        "home": -0.0349
+        "home": -0.0259,
+        "away": -0.0099
       },
       "best_pick": null,
-      "avg_overround": 0.0407,
+      "avg_overround": 0.0397,
       "model": "market_implied_v1",
-      "generated_at": "2026-12-22T02:15:55+08:00",
+      "generated_at": "2026-12-22T08:43:52+08:00",
       "model_score": {
         "type": "normal_margin",
         "sport": "NBA",
         "expected_margin": 8.5,
-        "expected_total": 221.5,
+        "expected_total": 220.0,
         "sigma": 12.0,
         "outcome_probs": {
           "home": 0.7606,
@@ -419,13 +419,13 @@
       "model_mc": {
         "n": 20000,
         "win_prob": {
-          "home": 0.7598,
-          "away": 0.2402
+          "home": 0.7628,
+          "away": 0.2372
         }
       },
-      "phase": "early_12h"
+      "phase": "pre_match_40m"
     },
-    "pre_pushed_at": "2026-12-22T02:15:55+08:00"
+    "pre_pushed_at": "2026-12-22T08:43:52+08:00"
   },
   "483be8704eeb3002663fd426b539bc84": {
     "prediction": {
