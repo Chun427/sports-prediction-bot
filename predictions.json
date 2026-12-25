@@ -1,1 +1,158 @@
-{}
+{
+  "a6555e8b7252dfb32f1817fc8c59ad83": {
+    "prediction": {
+      "game_id": "a6555e8b7252dfb32f1817fc8c59ad83",
+      "sport": "NBA",
+      "home": "New York Knicks",
+      "away": "San Antonio Spurs",
+      "start_time": "2026-12-26T01:00:00+08:00",
+      "market": {
+        "asian_handicap": 5.5,
+        "over_under": 213.5,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2026-12-25T10:55:06.377288+00:00"
+      },
+      "bookmaker_count": 9,
+      "fair_prob": {
+        "away": 0.6521,
+        "home": 0.3479
+      },
+      "best_odds": {
+        "home": 2.82,
+        "away": 1.5
+      },
+      "edge": {
+        "away": -0.0218,
+        "home": -0.019
+      },
+      "best_pick": null,
+      "avg_overround": 0.0393,
+      "model": "market_implied_v1",
+      "generated_at": "2026-12-25T18:55:05+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": -5.5,
+        "expected_total": 213.5,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.3234,
+          "away": 0.6766
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.3231,
+          "away": 0.6769
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2026-12-25T18:55:06+08:00"
+  },
+  "d60e7fc0690e4dff121a086395e24de4": {
+    "prediction": {
+      "game_id": "d60e7fc0690e4dff121a086395e24de4",
+      "sport": "NBA",
+      "home": "Boston Celtics",
+      "away": "Miami Heat",
+      "start_time": "2026-12-26T03:30:00+08:00",
+      "market": {
+        "asian_handicap": -6.5,
+        "over_under": 227.0,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2026-12-25T10:55:06.977593+00:00"
+      },
+      "bookmaker_count": 9,
+      "fair_prob": {
+        "away": 0.331,
+        "home": 0.669
+      },
+      "best_odds": {
+        "home": 1.45,
+        "away": 3.0
+      },
+      "edge": {
+        "away": -0.0071,
+        "home": -0.0299
+      },
+      "best_pick": null,
+      "avg_overround": 0.0429,
+      "model": "market_implied_v1",
+      "generated_at": "2026-12-25T18:55:06+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": 6.5,
+        "expected_total": 227.0,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.706,
+          "away": 0.294
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.705,
+          "away": 0.295
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2026-12-25T18:55:06+08:00"
+  },
+  "dfd908bad3a3bfcae9e08bf128273b18": {
+    "prediction": {
+      "game_id": "dfd908bad3a3bfcae9e08bf128273b18",
+      "sport": "NBA",
+      "home": "Los Angeles Lakers",
+      "away": "Philadelphia 76ers",
+      "start_time": "2026-12-26T06:00:00+08:00",
+      "market": {
+        "asian_handicap": 1.0,
+        "over_under": 219.5,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2026-12-25T10:55:07.611638+00:00"
+      },
+      "bookmaker_count": 8,
+      "fair_prob": {
+        "away": 0.5129,
+        "home": 0.4871
+      },
+      "best_odds": {
+        "home": 2.0,
+        "away": 1.89
+      },
+      "edge": {
+        "away": -0.0306,
+        "home": -0.0258
+      },
+      "best_pick": null,
+      "avg_overround": 0.0448,
+      "model": "market_implied_v1",
+      "generated_at": "2026-12-25T18:55:06+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": -1.0,
+        "expected_total": 219.5,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.4668,
+          "away": 0.5332
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.4636,
+          "away": 0.5364
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2026-12-25T18:55:07+08:00"
+  }
+}
