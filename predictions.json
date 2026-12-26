@@ -102,5 +102,265 @@
       "phase": "early_12h"
     },
     "pre_pushed_at": "2026-12-26T16:42:58+08:00"
+  },
+  "6d44f442ccd625d5aa74066003030039": {
+    "prediction": {
+      "game_id": "6d44f442ccd625d5aa74066003030039",
+      "sport": "NBA",
+      "home": "Utah Jazz",
+      "away": "Indiana Pacers",
+      "start_time": "2026-12-27T06:10:00+08:00",
+      "market": {
+        "asian_handicap": 3.0,
+        "over_under": 233.0,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2026-12-26T15:18:04.991948+00:00"
+      },
+      "bookmaker_count": 8,
+      "fair_prob": {
+        "home": 0.4197,
+        "away": 0.5803
+      },
+      "best_odds": {
+        "home": 2.34,
+        "away": 1.67
+      },
+      "edge": {
+        "home": -0.0178,
+        "away": -0.0309
+      },
+      "best_pick": null,
+      "avg_overround": 0.0406,
+      "model": "market_implied_v1",
+      "generated_at": "2026-12-26T23:18:04+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": -3.0,
+        "expected_total": 233.0,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.4013,
+          "away": 0.5987
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.396,
+          "away": 0.604
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2026-12-26T23:18:04+08:00"
+  },
+  "d9c0710852c86a326f1fc450fb4c25cd": {
+    "prediction": {
+      "game_id": "d9c0710852c86a326f1fc450fb4c25cd",
+      "sport": "NBA",
+      "home": "Brooklyn Nets",
+      "away": "New Orleans Pelicans",
+      "start_time": "2026-12-27T07:10:00+08:00",
+      "market": {
+        "asian_handicap": -2.0,
+        "over_under": 225.5,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2026-12-26T15:18:05.497216+00:00"
+      },
+      "bookmaker_count": 8,
+      "fair_prob": {
+        "home": 0.5452,
+        "away": 0.4548
+      },
+      "best_odds": {
+        "home": 1.78,
+        "away": 2.16
+      },
+      "edge": {
+        "home": -0.0295,
+        "away": -0.0177
+      },
+      "best_pick": null,
+      "avg_overround": 0.0422,
+      "model": "market_implied_v1",
+      "generated_at": "2026-12-26T23:18:04+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": 2.0,
+        "expected_total": 225.5,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.5662,
+          "away": 0.4338
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.5657,
+          "away": 0.4343
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2026-12-26T23:18:05+08:00"
+  },
+  "a6fc2e76df6f3a0287aa5dd686ed7adf": {
+    "prediction": {
+      "game_id": "a6fc2e76df6f3a0287aa5dd686ed7adf",
+      "sport": "NBA",
+      "home": "Orlando Magic",
+      "away": "Toronto Raptors",
+      "start_time": "2026-12-27T08:10:00+08:00",
+      "market": {
+        "asian_handicap": -3.5,
+        "over_under": 216.0,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2026-12-26T15:18:06.815669+00:00"
+      },
+      "bookmaker_count": 8,
+      "fair_prob": {
+        "home": 0.5955,
+        "away": 0.4045
+      },
+      "best_odds": {
+        "home": 1.66,
+        "away": 2.46
+      },
+      "edge": {
+        "home": -0.0115,
+        "away": -0.0049
+      },
+      "best_pick": null,
+      "avg_overround": 0.04,
+      "model": "market_implied_v1",
+      "generated_at": "2026-12-26T23:18:05+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": 3.5,
+        "expected_total": 216.0,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.6147,
+          "away": 0.3853
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.6134,
+          "away": 0.3866
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2026-12-26T23:18:06+08:00"
+  },
+  "3301eda55963f5f3b07831c63daf38c8": {
+    "prediction": {
+      "game_id": "3301eda55963f5f3b07831c63daf38c8",
+      "sport": "NBA",
+      "home": "Chicago Bulls",
+      "away": "Detroit Pistons",
+      "start_time": "2026-12-27T09:10:00+08:00",
+      "market": {
+        "asian_handicap": 3.5,
+        "over_under": 226.5,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2026-12-26T15:18:07.339042+00:00"
+      },
+      "bookmaker_count": 8,
+      "fair_prob": {
+        "home": 0.4033,
+        "away": 0.5967
+      },
+      "best_odds": {
+        "home": 2.41,
+        "away": 1.62
+      },
+      "edge": {
+        "home": -0.028,
+        "away": -0.0334
+      },
+      "best_pick": null,
+      "avg_overround": 0.0419,
+      "model": "market_implied_v1",
+      "generated_at": "2026-12-26T23:18:06+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": -3.5,
+        "expected_total": 226.5,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.3853,
+          "away": 0.6147
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.3891,
+          "away": 0.6109
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2026-12-26T23:18:07+08:00"
+  },
+  "c93e7c4124dedbbbdae8c014f49b46ce": {
+    "prediction": {
+      "game_id": "c93e7c4124dedbbbdae8c014f49b46ce",
+      "sport": "NBA",
+      "home": "Dallas Mavericks",
+      "away": "Phoenix Suns",
+      "start_time": "2026-12-27T09:10:00+08:00",
+      "market": {
+        "asian_handicap": -3.0,
+        "over_under": 221.5,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2026-12-26T15:18:07.852762+00:00"
+      },
+      "bookmaker_count": 8,
+      "fair_prob": {
+        "home": 0.5818,
+        "away": 0.4182
+      },
+      "best_odds": {
+        "home": 1.67,
+        "away": 2.32
+      },
+      "edge": {
+        "home": -0.0283,
+        "away": -0.0298
+      },
+      "best_pick": null,
+      "avg_overround": 0.041,
+      "model": "market_implied_v1",
+      "generated_at": "2026-12-26T23:18:07+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": 3.0,
+        "expected_total": 221.5,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.5987,
+          "away": 0.4013
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.5949,
+          "away": 0.4051
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2026-12-26T23:18:07+08:00"
   }
 }
