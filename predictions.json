@@ -7,53 +7,53 @@
       "away": "Oklahoma City Thunder",
       "start_time": "2026-12-28T04:40:00+08:00",
       "market": {
-        "asian_handicap": -16.0,
-        "over_under": 218.0,
+        "asian_handicap": -17.5,
+        "over_under": 219.5,
         "odds_source": "the-odds-api/consensus",
-        "timestamp": "2026-12-27T08:57:02.517680+00:00"
+        "timestamp": "2026-12-27T20:13:41.078323+00:00"
       },
       "bookmaker_count": 9,
       "fair_prob": {
-        "away": 0.1208,
-        "home": 0.8792
+        "away": 0.0991,
+        "home": 0.9009
       },
       "best_odds": {
-        "home": 1.1,
-        "away": 9.25
+        "home": 1.08,
+        "away": 11.5
       },
       "edge": {
-        "away": 0.1178,
-        "home": -0.0329
+        "away": 0.14,
+        "home": -0.0271
       },
       "best_pick": {
         "outcome": "away",
-        "edge": 0.1178,
-        "odds": 9.25
+        "edge": 0.14,
+        "odds": 11.5
       },
-      "avg_overround": 0.0426,
+      "avg_overround": 0.0408,
       "model": "market_implied_v1",
-      "generated_at": "2026-12-27T16:57:01+08:00",
+      "generated_at": "2026-12-28T04:13:40+08:00",
       "model_score": {
         "type": "normal_margin",
         "sport": "NBA",
-        "expected_margin": 16.0,
-        "expected_total": 218.0,
+        "expected_margin": 17.5,
+        "expected_total": 219.5,
         "sigma": 12.0,
         "outcome_probs": {
-          "home": 0.9088,
-          "away": 0.0912
+          "home": 0.9276,
+          "away": 0.0724
         }
       },
       "model_mc": {
         "n": 20000,
         "win_prob": {
-          "home": 0.9072,
-          "away": 0.0928
+          "home": 0.9271,
+          "away": 0.0729
         }
       },
-      "phase": "early_12h"
+      "phase": "pre_match_40m"
     },
-    "pre_pushed_at": "2026-12-27T16:57:02+08:00"
+    "pre_pushed_at": "2026-12-28T04:13:41+08:00"
   },
   "0bc6f06ce733090aebc162502efa0d7d": {
     "prediction": {
