@@ -106,5 +106,109 @@
       "phase": "early_12h"
     },
     "pre_pushed_at": "2026-12-28T21:48:27+08:00"
+  },
+  "df23cf6e2b3e81783be2f4e3a763b484": {
+    "prediction": {
+      "game_id": "df23cf6e2b3e81783be2f4e3a763b484",
+      "sport": "NBA",
+      "home": "Phoenix Suns",
+      "away": "Golden State Warriors",
+      "start_time": "2026-12-29T10:10:00+08:00",
+      "market": {
+        "asian_handicap": -9.5,
+        "over_under": 220.0,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2026-12-28T23:32:50.687450+00:00"
+      },
+      "bookmaker_count": 9,
+      "fair_prob": {
+        "home": 0.752,
+        "away": 0.248
+      },
+      "best_odds": {
+        "home": 1.29,
+        "away": 3.95
+      },
+      "edge": {
+        "home": -0.03,
+        "away": -0.0202
+      },
+      "best_pick": null,
+      "avg_overround": 0.0399,
+      "model": "market_implied_v1",
+      "generated_at": "2026-12-29T07:32:50+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": 9.5,
+        "expected_total": 220.0,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.7857,
+          "away": 0.2143
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.786,
+          "away": 0.214
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2026-12-29T07:32:50+08:00"
+  },
+  "0089ab0a60332be8537d525b8b1f2d65": {
+    "prediction": {
+      "game_id": "0089ab0a60332be8537d525b8b1f2d65",
+      "sport": "NBA",
+      "home": "Denver Nuggets",
+      "away": "Minnesota Timberwolves",
+      "start_time": "2026-12-29T11:40:00+08:00",
+      "market": {
+        "asian_handicap": -6.5,
+        "over_under": 229.5,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2026-12-28T23:32:51.249276+00:00"
+      },
+      "bookmaker_count": 9,
+      "fair_prob": {
+        "home": 0.6798,
+        "away": 0.3202
+      },
+      "best_odds": {
+        "home": 1.43,
+        "away": 3.1
+      },
+      "edge": {
+        "home": -0.0279,
+        "away": -0.0073
+      },
+      "best_pick": null,
+      "avg_overround": 0.0417,
+      "model": "market_implied_v1",
+      "generated_at": "2026-12-29T07:32:50+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": 6.5,
+        "expected_total": 229.5,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.706,
+          "away": 0.294
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.7048,
+          "away": 0.2952
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2026-12-29T07:32:51+08:00"
   }
 }
