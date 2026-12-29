@@ -310,5 +310,161 @@
       "phase": "early_12h"
     },
     "pre_pushed_at": "2026-12-29T21:12:00+08:00"
+  },
+  "aac71b496263ce2637259cbac589d7bd": {
+    "prediction": {
+      "game_id": "aac71b496263ce2637259cbac589d7bd",
+      "sport": "NBA",
+      "home": "Portland Trail Blazers",
+      "away": "Brooklyn Nets",
+      "start_time": "2026-12-30T11:10:00+08:00",
+      "market": {
+        "asian_handicap": -9.5,
+        "over_under": 223.0,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2026-12-29T20:47:19.321520+00:00"
+      },
+      "bookmaker_count": 9,
+      "fair_prob": {
+        "away": 0.244,
+        "home": 0.756
+      },
+      "best_odds": {
+        "home": 1.28,
+        "away": 4.0
+      },
+      "edge": {
+        "away": -0.0238,
+        "home": -0.0324
+      },
+      "best_pick": null,
+      "avg_overround": 0.0426,
+      "model": "market_implied_v1",
+      "generated_at": "2026-12-30T04:47:18+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": 9.5,
+        "expected_total": 223.0,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.7857,
+          "away": 0.2143
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.7921,
+          "away": 0.2079
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2026-12-30T04:47:19+08:00"
+  },
+  "c8bd3a929fd86a39fe412323fdc811af": {
+    "prediction": {
+      "game_id": "c8bd3a929fd86a39fe412323fdc811af",
+      "sport": "NBA",
+      "home": "Sacramento Kings",
+      "away": "Philadelphia 76ers",
+      "start_time": "2026-12-30T11:10:00+08:00",
+      "market": {
+        "asian_handicap": 9.5,
+        "over_under": 229.0,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2026-12-29T20:47:20.014722+00:00"
+      },
+      "bookmaker_count": 9,
+      "fair_prob": {
+        "away": 0.7647,
+        "home": 0.2353
+      },
+      "best_odds": {
+        "home": 4.15,
+        "away": 1.26
+      },
+      "edge": {
+        "away": -0.0365,
+        "home": -0.0235
+      },
+      "best_pick": null,
+      "avg_overround": 0.0425,
+      "model": "market_implied_v1",
+      "generated_at": "2026-12-30T04:47:19+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": -9.5,
+        "expected_total": 229.0,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.2143,
+          "away": 0.7857
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.21,
+          "away": 0.79
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2026-12-30T04:47:20+08:00"
+  },
+  "d71e6cdb6fb61191229763c7fbf314cb": {
+    "prediction": {
+      "game_id": "d71e6cdb6fb61191229763c7fbf314cb",
+      "sport": "NBA",
+      "home": "Los Angeles Lakers",
+      "away": "Houston Rockets",
+      "start_time": "2026-12-30T11:40:00+08:00",
+      "market": {
+        "asian_handicap": 1.0,
+        "over_under": 224.5,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2026-12-29T20:47:20.750045+00:00"
+      },
+      "bookmaker_count": 8,
+      "fair_prob": {
+        "away": 0.5158,
+        "home": 0.4842
+      },
+      "best_odds": {
+        "home": 2.02,
+        "away": 1.87
+      },
+      "edge": {
+        "away": -0.0355,
+        "home": -0.0219
+      },
+      "best_pick": null,
+      "avg_overround": 0.0445,
+      "model": "market_implied_v1",
+      "generated_at": "2026-12-30T04:47:20+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": -1.0,
+        "expected_total": 224.5,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.4668,
+          "away": 0.5332
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.4688,
+          "away": 0.5312
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2026-12-30T04:47:20+08:00"
   }
 }
