@@ -54,5 +54,277 @@
       "phase": "early_12h"
     },
     "pre_pushed_at": "2027-01-01T19:29:38+08:00"
+  },
+  "fd7f1e2627194d4c3aac56e52b2313f2": {
+    "prediction": {
+      "game_id": "fd7f1e2627194d4c3aac56e52b2313f2",
+      "sport": "NBA",
+      "home": "Detroit Pistons",
+      "away": "Orlando Magic",
+      "start_time": "2027-01-02T08:40:00+08:00",
+      "market": {
+        "asian_handicap": -7.0,
+        "over_under": 212.0,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2027-01-01T18:59:02.749374+00:00"
+      },
+      "bookmaker_count": 9,
+      "fair_prob": {
+        "home": 0.6925,
+        "away": 0.3075
+      },
+      "best_odds": {
+        "home": 1.4,
+        "away": 3.35
+      },
+      "edge": {
+        "home": -0.0304,
+        "away": 0.03
+      },
+      "best_pick": {
+        "outcome": "away",
+        "edge": 0.03,
+        "odds": 3.35
+      },
+      "avg_overround": 0.0432,
+      "model": "market_implied_v1",
+      "generated_at": "2027-01-02T02:59:02+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": 7.0,
+        "expected_total": 212.0,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.7202,
+          "away": 0.2798
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.7228,
+          "away": 0.2772
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2027-01-02T02:59:02+08:00"
+  },
+  "4bf3ad85e25b0ca7e0a5a6931312fc6c": {
+    "prediction": {
+      "game_id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
+      "sport": "NBA",
+      "home": "Toronto Raptors",
+      "away": "Los Angeles Clippers",
+      "start_time": "2027-01-02T08:40:00+08:00",
+      "market": {
+        "asian_handicap": -9.5,
+        "over_under": 218.5,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2027-01-01T18:59:03.400067+00:00"
+      },
+      "bookmaker_count": 9,
+      "fair_prob": {
+        "home": 0.7605,
+        "away": 0.2395
+      },
+      "best_odds": {
+        "home": 1.27,
+        "away": 4.15
+      },
+      "edge": {
+        "home": -0.0342,
+        "away": -0.006
+      },
+      "best_pick": null,
+      "avg_overround": 0.0428,
+      "model": "market_implied_v1",
+      "generated_at": "2027-01-02T02:59:02+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": 9.5,
+        "expected_total": 218.5,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.7857,
+          "away": 0.2143
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.7885,
+          "away": 0.2115
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2027-01-02T02:59:03+08:00"
+  },
+  "8e77ce35933c6111ecd32e5cfd7bf93f": {
+    "prediction": {
+      "game_id": "8e77ce35933c6111ecd32e5cfd7bf93f",
+      "sport": "NBA",
+      "home": "Milwaukee Bucks",
+      "away": "Philadelphia 76ers",
+      "start_time": "2027-01-02T09:10:00+08:00",
+      "market": {
+        "asian_handicap": 13.0,
+        "over_under": 229.5,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2027-01-01T18:59:03.902067+00:00"
+      },
+      "bookmaker_count": 9,
+      "fair_prob": {
+        "home": 0.1572,
+        "away": 0.8428
+      },
+      "best_odds": {
+        "home": 6.6,
+        "away": 1.15
+      },
+      "edge": {
+        "home": 0.0376,
+        "away": -0.0308
+      },
+      "best_pick": {
+        "outcome": "home",
+        "edge": 0.0376,
+        "odds": 6.6
+      },
+      "avg_overround": 0.0429,
+      "model": "market_implied_v1",
+      "generated_at": "2027-01-02T02:59:03+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": -13.0,
+        "expected_total": 229.5,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.1393,
+          "away": 0.8607
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.1419,
+          "away": 0.858
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2027-01-02T02:59:03+08:00"
+  },
+  "73848306120bddb1683f27c1ce84357a": {
+    "prediction": {
+      "game_id": "73848306120bddb1683f27c1ce84357a",
+      "sport": "NBA",
+      "home": "Houston Rockets",
+      "away": "Dallas Mavericks",
+      "start_time": "2027-01-02T09:40:00+08:00",
+      "market": {
+        "asian_handicap": -13.5,
+        "over_under": 219.5,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2027-01-01T18:59:04.466587+00:00"
+      },
+      "bookmaker_count": 9,
+      "fair_prob": {
+        "home": 0.8451,
+        "away": 0.1549
+      },
+      "best_odds": {
+        "home": 1.14,
+        "away": 6.5
+      },
+      "edge": {
+        "home": -0.0365,
+        "away": 0.0066
+      },
+      "best_pick": {
+        "outcome": "away",
+        "edge": 0.0066,
+        "odds": 6.5
+      },
+      "avg_overround": 0.042,
+      "model": "market_implied_v1",
+      "generated_at": "2027-01-02T02:59:03+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": 13.5,
+        "expected_total": 219.5,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.8697,
+          "away": 0.1303
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.8707,
+          "away": 0.1293
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2027-01-02T02:59:04+08:00"
+  },
+  "1ab2241c43e97bc22420e000a1521e9e": {
+    "prediction": {
+      "game_id": "1ab2241c43e97bc22420e000a1521e9e",
+      "sport": "NBA",
+      "home": "Utah Jazz",
+      "away": "Boston Celtics",
+      "start_time": "2027-01-02T10:40:00+08:00",
+      "market": {
+        "asian_handicap": 8.5,
+        "over_under": 225.5,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2027-01-01T18:59:04.996176+00:00"
+      },
+      "bookmaker_count": 9,
+      "fair_prob": {
+        "home": 0.2477,
+        "away": 0.7523
+      },
+      "best_odds": {
+        "home": 4.0,
+        "away": 1.28
+      },
+      "edge": {
+        "home": -0.009,
+        "away": -0.0371
+      },
+      "best_pick": null,
+      "avg_overround": 0.0413,
+      "model": "market_implied_v1",
+      "generated_at": "2027-01-02T02:59:04+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": -8.5,
+        "expected_total": 225.5,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.2394,
+          "away": 0.7606
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.239,
+          "away": 0.761
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2027-01-02T02:59:04+08:00"
   }
 }
