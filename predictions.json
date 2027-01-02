@@ -470,5 +470,57 @@
       "phase": "early_12h"
     },
     "pre_pushed_at": "2027-01-02T22:19:36+08:00"
+  },
+  "ed918300f9d1e14479a4abc1524783f5": {
+    "prediction": {
+      "game_id": "ed918300f9d1e14479a4abc1524783f5",
+      "sport": "NBA",
+      "home": "Portland Trail Blazers",
+      "away": "Boston Celtics",
+      "start_time": "2027-01-03T11:10:00+08:00",
+      "market": {
+        "asian_handicap": 1.5,
+        "over_under": 223.0,
+        "odds_source": "the-odds-api/consensus",
+        "timestamp": "2027-01-02T19:31:22.521414+00:00"
+      },
+      "bookmaker_count": 9,
+      "fair_prob": {
+        "away": 0.535,
+        "home": 0.465
+      },
+      "best_odds": {
+        "home": 2.12,
+        "away": 1.81
+      },
+      "edge": {
+        "away": -0.0316,
+        "home": -0.0142
+      },
+      "best_pick": null,
+      "avg_overround": 0.043,
+      "model": "market_implied_v1",
+      "generated_at": "2027-01-03T03:31:21+08:00",
+      "model_score": {
+        "type": "normal_margin",
+        "sport": "NBA",
+        "expected_margin": -1.5,
+        "expected_total": 223.0,
+        "sigma": 12.0,
+        "outcome_probs": {
+          "home": 0.4503,
+          "away": 0.5497
+        }
+      },
+      "model_mc": {
+        "n": 20000,
+        "win_prob": {
+          "home": 0.4448,
+          "away": 0.5552
+        }
+      },
+      "phase": "early_12h"
+    },
+    "pre_pushed_at": "2027-01-03T03:31:22+08:00"
   }
 }
